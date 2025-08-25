@@ -97,3 +97,4 @@ schema.sql         # DB + table + seed
 
 ## License
 MIT
+# school-management-api
